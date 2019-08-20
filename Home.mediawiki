@@ -1,4 +1,5 @@
-Python input student list and select all students example. All data in dict. No data base yet.
+Without database use make students data list via input terminal.
+
     student_list = []
     condition = True
     first = False
@@ -22,5 +23,5 @@ Python input student list and select all students example. All data in dict. No 
         first = True
     print("-------------------------------------------")
     for student in student_list:
-        print(student["firstName"], '  |', student["ageStudent"], '  |  ', student["cardId"])
+        print(student["firstName"], '  |  ', student["ageStudent"], '  |  ', student["cardId"])
     print("-------------------------------------------")
