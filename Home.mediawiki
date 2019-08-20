@@ -1,6 +1,4 @@
-Welcome to the python_issues wiki!
-
-`student_list = []
+student_list = []
 condition = True
 first = False
 while condition:
@@ -21,8 +19,7 @@ while condition:
     }
     student_list.append(dict_student)
     first = True
-
 print("-------------------------------------------")
 for student in student_list:
     print(student["firstName"], '  |', student["ageStudent"], '  |  ', student["cardId"])
-print("-------------------------------------------")`
+print("-------------------------------------------")
