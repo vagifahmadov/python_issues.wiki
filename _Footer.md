@@ -6,4 +6,4 @@ def filter_symb(compare):
             compare = compare.replace(sym, " ")
         if double_space in compare:
             compare = compare.replace(double_space, " ")
-    return compare``
+    return compare
