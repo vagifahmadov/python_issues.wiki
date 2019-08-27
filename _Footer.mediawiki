@@ -1,4 +1,4 @@
-**Filter symbols in text**
+*Filter symbols in text
 
 def filter_symb(compare):
     base_replace = "$#?/-.,:\|*+@!%^()=~"
